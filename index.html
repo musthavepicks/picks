@@ -294,7 +294,7 @@
           type="text"
           id="searchInput"
           class="search-input"
-          placeholder="Search by number (e.g. 3) or keyword (e.g. dog, feeder)..."
+          placeholder="Search by number (e.g. 1, 4) or keyword (e.g. dog, feeder)..."
           autocomplete="off"
         />
         <button id="clearBtn" class="clear-btn" aria-label="Clear search">&times;</button>
@@ -313,62 +313,62 @@
 
   <script>
     const PRODUCTS = [
-  {
-    "id": 1,
-    "title": "Dog Nail Scratch Board with Treat Box",
-    "searchTag": "Dog nail scratch board",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256811827721743.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png_220x220.png_.avif"
-  },
-  {
-    "id": 2,
-    "title": "Waterproof Dog Car Seat Hammock Cover",
-    "searchTag": "Dog car seat cover",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806645057902.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
-  },
-  {
-    "id": 3,
-    "title": "Interactive Duck Treat Dispenser Toy",
-    "searchTag": "Duck dog treat dispenser",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809223587943.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
-  },
-  {
-    "id": 4,
-    "title": "Portable Silicone Dog Paw Cleaner Cup",
-    "searchTag": "Dog paw cleaner cup",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809693626812.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png?has_lang=1&ver=2_220x220.png_.avif"
-  },
-  {
-    "id": 5,
-    "title": "ROJECO Automatic Smart Pet Feeder",
-    "searchTag": "ROJECO automatic pet feeder",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805907871999.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
-  },
-  {
-    "id": 6,
-    "title": "USB Rechargeable Glowing LED Dog Collar",
-    "searchTag": "LED light up dog collar",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807958599626.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
-  },
-  {
-    "id": 7,
-    "title": "ROJECO Automatic Smart Laser Cat Toy",
-    "searchTag": "ROJECO automatic laser toy",
-    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806910814614.html",
-    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg",
-    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg_220x220q75.jpg_.avif"
-  }
+      {
+            "id": 1,
+            "title": "Portable Silicone Dog Paw Cleaner Cup",
+            "searchTag": "Dog paw cleaner cup",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809693626812.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png?has_lang=1&ver=2_220x220.png_.avif"
+      },
+      {
+            "id": 2,
+            "title": "Waterproof Dog Car Seat Hammock Cover",
+            "searchTag": "Dog car seat cover",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806645057902.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+      },
+      {
+            "id": 3,
+            "title": "USB Rechargeable Glowing LED Dog Collar",
+            "searchTag": "LED light up dog collar",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807958599626.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+      },
+      {
+            "id": 4,
+            "title": "Interactive Duck Treat Dispenser Toy",
+            "searchTag": "Duck dog treat dispenser",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809223587943.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+      },
+      {
+            "id": 5,
+            "title": "ROJECO Automatic Smart Laser Cat Toy",
+            "searchTag": "ROJECO automatic laser toy",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806910814614.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg_220x220q75.jpg_.avif"
+      },
+      {
+            "id": 6,
+            "title": "ROJECO Automatic Smart Pet Feeder",
+            "searchTag": "ROJECO automatic pet feeder",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805907871999.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+      },
+      {
+            "id": 7,
+            "title": "Dog Nail Scratch Board with Treat Box",
+            "searchTag": "Dog nail scratch board",
+            "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256811827721743.html",
+            "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png",
+            "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png_220x220.png_.avif"
+      }
 ];
 
     const gridEl = document.getElementById("productsGrid");
@@ -389,7 +389,6 @@
 
     function renderProducts(query = "") {
       const cleanQuery = query.trim().toLowerCase().replace(/^#/, "");
-
       const sorted = [...PRODUCTS].sort((a, b) => b.id - a.id);
 
       const filtered = sorted.filter((item) => {
