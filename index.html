@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Must-Have Picks — Viral Finds & Gadgets</title>
+  <style>
+    :root {
+      --bg: #f5f6f8;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #ff4747;
+      --accent-hover: #e03535;
+      --badge-bg: #111827;
+      --badge-text: #ffffff;
+      --border: #e5e7eb;
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.4;
+      padding-bottom: 40px;
+    }
+
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      padding: 14px 16px 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+    }
+
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 6px;
+    }
+
+    .brand-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      display: inline-block;
+    }
+
+    .disclosure {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      line-height: 1.35;
+    }
+
+    .search-box {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-input {
+      width: 100%;
+      padding: 12px 40px 12px 16px;
+      font-size: 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      background: #f9fafb;
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+      background: #ffffff;
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: #e5e7eb;
+      border: none;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      font-size: 14px;
+      color: #374151;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .clear-btn.visible {
+      display: flex;
+    }
+
+    main {
+      padding: 16px;
+    }
+
+    .results-meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-weight: 500;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    @media (min-width: 520px) {
+      .grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+      transition: transform 0.15s ease;
+    }
+
+    .card:active {
+      transform: scale(0.99);
+    }
+
+    .thumb-wrap {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: #ffffff;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .thumb-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .number-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      font-size: 18px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+      z-index: 2;
+    }
+
+    .placeholder-box {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+      color: #6b7280;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .placeholder-num {
+      font-size: 36px;
+      font-weight: 900;
+      color: #9ca3af;
+      margin-bottom: 6px;
+    }
+
+    .placeholder-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: #6b7280;
+    }
+
+    .card-body {
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 12px;
+      border-top: 1px solid #f3f4f6;
+    }
+
+    .product-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      line-height: 1.35;
+    }
+
+    .cta-btn {
+      display: block;
+      width: 100%;
+      text-align: center;
+      background: var(--accent);
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 13px 16px;
+      border-radius: 12px;
+      transition: background 0.15s ease;
+    }
+
+    .cta-btn:hover {
+      background: var(--accent-hover);
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 48px 16px;
+      background: var(--card);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      display: none;
+    }
+
+    .empty-state h3 {
+      font-size: 17px;
+      margin-bottom: 6px;
+    }
+
+    .empty-state p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <div class="brand-row">
+        <div class="brand-title">
+          <span class="brand-dot"></span>
+          Must-Have Picks
+        </div>
+      </div>
+      <div class="disclosure">
+        As an AliExpress Associate, I earn from qualifying purchases.
+      </div>
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search by number (e.g. 3) or keyword (e.g. dog, feeder)..."
+          autocomplete="off"
+        />
+        <button id="clearBtn" class="clear-btn" aria-label="Clear search">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div id="resultsMeta" class="results-meta">Showing all picks (newest first)</div>
+    <div id="productsGrid" class="grid"></div>
+    <div id="emptyState" class="empty-state">
+      <h3>No matching items found</h3>
+      <p>Try searching by item number (like 1, 2, 7) or another keyword.</p>
+    </div>
+  </main>
+
+  <script>
+    const PRODUCTS = [
+  {
+    "id": 1,
+    "title": "Dog Nail Scratch Board with Treat Box",
+    "searchTag": "Dog nail scratch board",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256811827721743.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png_220x220.png_.avif"
+  },
+  {
+    "id": 2,
+    "title": "Waterproof Dog Car Seat Hammock Cover",
+    "searchTag": "Dog car seat cover",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806645057902.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+  },
+  {
+    "id": 3,
+    "title": "Interactive Duck Treat Dispenser Toy",
+    "searchTag": "Duck dog treat dispenser",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809223587943.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+  },
+  {
+    "id": 4,
+    "title": "Portable Silicone Dog Paw Cleaner Cup",
+    "searchTag": "Dog paw cleaner cup",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809693626812.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png?has_lang=1&ver=2_220x220.png_.avif"
+  },
+  {
+    "id": 5,
+    "title": "ROJECO Automatic Smart Pet Feeder",
+    "searchTag": "ROJECO automatic pet feeder",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805907871999.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+  },
+  {
+    "id": 6,
+    "title": "USB Rechargeable Glowing LED Dog Collar",
+    "searchTag": "LED light up dog collar",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807958599626.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg?has_lang=1&ver=2_220x220q75.jpg_.avif"
+  },
+  {
+    "id": 7,
+    "title": "ROJECO Automatic Smart Laser Cat Toy",
+    "searchTag": "ROJECO automatic laser toy",
+    "link": "https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806910814614.html",
+    "image": "https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg",
+    "fallbackImage": "https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg_220x220q75.jpg_.avif"
+  }
+];
+
+    const gridEl = document.getElementById("productsGrid");
+    const searchInput = document.getElementById("searchInput");
+    const clearBtn = document.getElementById("clearBtn");
+    const resultsMeta = document.getElementById("resultsMeta");
+    const emptyState = document.getElementById("emptyState");
+
+    function createPlaceholder(item) {
+      const box = document.createElement("div");
+      box.className = "placeholder-box";
+      box.innerHTML = `
+        <div class="placeholder-num">#${item.id}</div>
+        <div class="placeholder-label">Must-Have Pick</div>
+      `;
+      return box;
+    }
+
+    function renderProducts(query = "") {
+      const cleanQuery = query.trim().toLowerCase().replace(/^#/, "");
+
+      const sorted = [...PRODUCTS].sort((a, b) => b.id - a.id);
+
+      const filtered = sorted.filter((item) => {
+        if (!cleanQuery) return true;
+        const idStr = String(item.id);
+        const titleMatch = item.title.toLowerCase().includes(cleanQuery);
+        const tagMatch = (item.searchTag || "").toLowerCase().includes(cleanQuery);
+        const idMatch = idStr === cleanQuery || idStr.includes(cleanQuery);
+        return idMatch || titleMatch || tagMatch;
+      });
+
+      gridEl.innerHTML = "";
+
+      if (filtered.length === 0) {
+        emptyState.style.display = "block";
+        resultsMeta.textContent = "0 items found";
+        return;
+      }
+
+      emptyState.style.display = "none";
+      resultsMeta.textContent = cleanQuery
+        ? `Found ${filtered.length} item(s)`
+        : `Showing ${filtered.length} picks (newest first)`;
+
+      filtered.forEach((item) => {
+        const card = document.createElement("article");
+        card.className = "card";
+
+        const thumbWrap = document.createElement("div");
+        thumbWrap.className = "thumb-wrap";
+
+        const badge = document.createElement("div");
+        badge.className = "number-badge";
+        badge.textContent = `#${item.id}`;
+        thumbWrap.appendChild(badge);
+
+        if (item.image && item.image.trim() !== "") {
+          const img = document.createElement("img");
+          img.src = item.image.trim();
+          img.alt = item.title;
+          img.loading = "lazy";
+          img.referrerPolicy = "no-referrer";
+          img.onerror = function () {
+            if (item.fallbackImage && this.src !== item.fallbackImage) {
+              this.src = item.fallbackImage;
+            } else {
+              this.remove();
+              thumbWrap.appendChild(createPlaceholder(item));
+            }
+          };
+          thumbWrap.appendChild(img);
+        } else {
+          thumbWrap.appendChild(createPlaceholder(item));
+        }
+
+        const body = document.createElement("div");
+        body.className = "card-body";
+
+        const titleEl = document.createElement("h2");
+        titleEl.className = "product-title";
+        titleEl.textContent = item.title;
+
+        const btn = document.createElement("a");
+        btn.className = "cta-btn";
+        btn.href = item.link;
+        btn.target = "_blank";
+        btn.rel = "noopener noreferrer nofollow";
+        btn.textContent = "Check Price on AliExpress";
+
+        body.appendChild(titleEl);
+        body.appendChild(btn);
+
+        card.appendChild(thumbWrap);
+        card.appendChild(body);
+        gridEl.appendChild(card);
+      });
+    }
+
+    searchInput.addEventListener("input", (e) => {
+      const val = e.target.value;
+      clearBtn.classList.toggle("visible", val.length > 0);
+      renderProducts(val);
+    });
+
+    clearBtn.addEventListener("click", () => {
+      searchInput.value = "";
+      clearBtn.classList.remove("visible");
+      renderProducts("");
+      searchInput.focus();
+    });
+
+    renderProducts();
+  </script>
+</body>
+</html>
