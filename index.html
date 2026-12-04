@@ -1,351 +1,399 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
   <title>Must-Have Picks — Viral AliExpress Finds</title>
   <style>
     :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #ef4444;
-      --accent-hover: #dc2626;
-      --sec: #334155;
-      --sec-hover: #475569;
+      --bg: #f6f7fb;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --accent: #ff4747;
+      --accent-hover: #e03535;
+      --border: #e5e7eb;
     }
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.5;
+      line-height: 1.4;
       padding-bottom: 48px;
     }
     header {
+      background: #111827;
+      color: #ffffff;
+      padding: 28px 16px 24px;
       text-align: center;
-      padding: 24px 16px 16px;
-      max-width: 960px;
-      margin: 0 auto;
     }
-    .disclosure {
-      font-size: 12px;
-      color: var(--muted);
-      margin-bottom: 10px;
-    }
-    h1 {
-      font-size: 26px;
+    header h1 {
+      font-size: 1.65rem;
       font-weight: 800;
       letter-spacing: -0.02em;
       margin-bottom: 6px;
     }
-    .subtitle {
-      color: var(--muted);
-      font-size: 14px;
-      margin-bottom: 18px;
+    header p {
+      font-size: 0.95rem;
+      color: #d1d5db;
+      max-width: 520px;
+      margin: 0 auto 12px;
     }
-    .search-box {
-      max-width: 480px;
-      margin: 0 auto 8px;
-      position: relative;
+    .disclosure {
+      display: inline-block;
+      font-size: 0.75rem;
+      color: #9ca3af;
+      background: rgba(255,255,255,0.08);
+      padding: 5px 12px;
+      border-radius: 999px;
     }
-    .search-box input {
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 0;
+    }
+    .search-wrap {
+      margin-bottom: 20px;
+    }
+    .search-input {
       width: 100%;
       padding: 13px 16px;
+      font-size: 1rem;
+      border: 1px solid var(--border);
       border-radius: 12px;
-      border: 1px solid #334155;
-      background: #1e293b;
-      color: #fff;
-      font-size: 16px;
+      background: #ffffff;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
       outline: none;
     }
-    .search-box input:focus {
+    .search-input:focus {
       border-color: var(--accent);
     }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
       gap: 16px;
-      max-width: 960px;
-      margin: 16px auto 0;
-      padding: 0 16px;
     }
     .card {
+      position: relative;
       background: var(--card);
+      border: 1px solid var(--border);
       border-radius: 16px;
       overflow: hidden;
-      border: 1px solid rgba(255,255,255,0.06);
-      position: relative;
       display: flex;
       flex-direction: column;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.04);
     }
     .badge {
       position: absolute;
       top: 10px;
       left: 10px;
-      background: var(--accent);
-      color: #fff;
+      background: #111827;
+      color: #ffffff;
       font-weight: 800;
-      font-size: 14px;
+      font-size: 0.85rem;
       padding: 4px 10px;
       border-radius: 999px;
       z-index: 2;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.4);
     }
-    .img-wrap {
+    .thumb {
       width: 100%;
       aspect-ratio: 1 / 1;
-      background: #fff;
+      background: #f3f4f6;
       display: flex;
       align-items: center;
       justify-content: center;
       overflow: hidden;
     }
-    .img-wrap img {
+    .thumb img {
       width: 100%;
       height: 100%;
       object-fit: cover;
+      display: block;
     }
-    .img-fallback {
-      font-size: 32px;
-      font-weight: 800;
-      color: #64748b;
+    .fallback-box {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+      color: #4b5563;
+      font-weight: 700;
+      font-size: 1.1rem;
+      text-align: center;
+      padding: 16px;
     }
     .card-body {
       padding: 14px;
       display: flex;
       flex-direction: column;
-      gap: 8px;
       flex: 1;
     }
     .card-title {
-      font-size: 15px;
+      font-size: 1rem;
       font-weight: 700;
-      margin-bottom: auto;
-      padding-bottom: 6px;
+      margin-bottom: 4px;
     }
-    .btn-primary, .btn-secondary {
+    .card-sub {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .btn-group {
+      margin-top: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .btn {
       display: block;
       text-align: center;
       text-decoration: none;
       font-weight: 700;
-      font-size: 14px;
-      padding: 11px 12px;
+      font-size: 0.9rem;
+      padding: 10px 12px;
       border-radius: 10px;
       transition: background 0.15s ease;
     }
     .btn-primary {
       background: var(--accent);
-      color: #fff;
+      color: #ffffff;
     }
     .btn-primary:hover {
       background: var(--accent-hover);
     }
     .btn-secondary {
-      background: var(--sec);
-      color: #e2e8f0;
-      font-size: 13px;
-      padding: 9px 12px;
+      background: #f3f4f6;
+      color: #374151;
+      border: 1px solid #e5e7eb;
+      font-size: 0.82rem;
+      padding: 8px 10px;
     }
     .btn-secondary:hover {
-      background: var(--sec-hover);
-    }
-    .empty-msg {
-      text-align: center;
-      color: var(--muted);
-      padding: 32px 16px;
-      display: none;
+      background: #e5e7eb;
     }
   </style>
 </head>
 <body>
   <header>
-    <p class="disclosure">As an AliExpress Associate, I earn from qualifying purchases.</p>
-    <h1>Must-Have Picks 🔥</h1>
-    <p class="subtitle">Type the product number (#1 – #12) or keyword from the video</p>
-    <div class="search-box">
-      <input type="text" id="searchInput" placeholder="Search #1, #8, pump, umbrella..." />
-    </div>
+    <h1>Must-Have Picks</h1>
+    <p>Find every viral AliExpress gadget by its number from our Shorts &amp; Reels.</p>
+    <div class="disclosure">As an AliExpress Associate, I earn from qualifying purchases.</div>
   </header>
 
-  <main class="grid" id="productGrid">
-    
-      <div class="card" data-num="1" data-title="portable silicone dog paw cleaner cup dog paw cleaner cup">
-        <div class="badge">#1</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png" alt="Portable Silicone Dog Paw Cleaner Cup" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#1</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#1 Portable Silicone Dog Paw Cleaner Cup</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809693626812.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809693626812.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-dog-paw-cleaner-cup.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-dog-paw-cleaner-cup.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="2" data-title="waterproof dog car seat hammock cover dog car seat cover">
-        <div class="badge">#2</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg" alt="Waterproof Dog Car Seat Hammock Cover" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#2</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#2 Waterproof Dog Car Seat Hammock Cover</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806645057902.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806645057902.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-dog-car-seat-cover.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-dog-car-seat-cover.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="3" data-title="usb rechargeable glowing led dog collar led light up dog collar">
-        <div class="badge">#3</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg" alt="USB Rechargeable Glowing LED Dog Collar" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#3</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#3 USB Rechargeable Glowing LED Dog Collar</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807958599626.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807958599626.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-led-light-up-dog-collar.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-led-light-up-dog-collar.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="4" data-title="interactive duck treat dispenser toy duck dog treat dispenser">
-        <div class="badge">#4</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg" alt="Interactive Duck Treat Dispenser Toy" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#4</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#4 Interactive Duck Treat Dispenser Toy</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809223587943.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809223587943.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-duck-dog-treat-dispenser.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-duck-dog-treat-dispenser.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="5" data-title="rojeco automatic smart laser cat toy rojeco automatic laser toy">
-        <div class="badge">#5</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg" alt="ROJECO Automatic Smart Laser Cat Toy" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#5</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#5 ROJECO Automatic Smart Laser Cat Toy</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806910814614.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806910814614.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-rojeco-automatic-laser-toy.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-rojeco-automatic-laser-toy.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="6" data-title="rojeco automatic smart pet feeder rojeco automatic pet feeder">
-        <div class="badge">#6</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg" alt="ROJECO Automatic Smart Pet Feeder" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#6</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#6 ROJECO Automatic Smart Pet Feeder</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805907871999.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805907871999.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-rojeco-automatic-pet-feeder.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-rojeco-automatic-pet-feeder.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="7" data-title="dog nail scratch board with treat box dog nail scratch board">
-        <div class="badge">#7</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png" alt="Dog Nail Scratch Board with Treat Box" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#7</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#7 Dog Nail Scratch Board with Treat Box</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256811827721743.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256811827721743.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-dog-nail-scratch-board.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-dog-nail-scratch-board.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="8" data-title="cordless stick water transfer pump (makita 18v) cordless stick water transfer pump">
-        <div class="badge">#8</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sdde527ed7e564f0cb63ca6a7d7fc4749P.jpg" alt="Cordless Stick Water Transfer Pump (Makita 18V)" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#8</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#8 Cordless Stick Water Transfer Pump (Makita 18V)</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806729438227.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806729438227.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-cordless-stick-water-transfer-pump.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-cordless-stick-water-transfer-pump.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="9" data-title="cordless digital car tire air pump (dewalt 20v) cordless tire air pump">
-        <div class="badge">#9</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sefd9adf57ac54b7c8a33bc7c0faf8d7dO.png" alt="Cordless Digital Car Tire Air Pump (DeWalt 20V)" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#9</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#9 Cordless Digital Car Tire Air Pump (DeWalt 20V)</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809584197522.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809584197522.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-cordless-tire-air-pump.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-cordless-tire-air-pump.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="10" data-title="liquid electrical tape waterproof wire insulation liquid electrical tape">
-        <div class="badge">#10</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S8ae3702334b84654a3abf305ce0af94be.png" alt="Liquid Electrical Tape Waterproof Wire Insulation" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#10</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#10 Liquid Electrical Tape Waterproof Wire Insulation</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808929976212.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808929976212.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-liquid-electrical-tape.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-liquid-electrical-tape.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="11" data-title="mellif high volume cordless compressed air duster cordless compressed air duster">
-        <div class="badge">#11</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb8846b202dd545e39b62ae4b38e3ca488.jpg" alt="Mellif High Volume Cordless Compressed Air Duster" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#11</div>
-        </div>
-        <div class="card-body">
-          <h3 class="card-title">#11 Mellif High Volume Cordless Compressed Air Duster</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806105429289.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806105429289.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-cordless-compressed-air-duster.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-cordless-compressed-air-duster.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
-        </div>
-      </div>
-      <div class="card" data-num="12" data-title="stormproof windproof automatic folding umbrella automatic windproof umbrella">
+  <main class="container">
+    <div class="search-wrap">
+      <input id="searchInput" class="search-input" type="text" placeholder="Search by number (e.g. #12, #8) or product name...">
+    </div>
+
+    <section class="grid" id="productGrid">
+
+      <article class="card" data-search="#12 stormproof windproof automatic folding umbrella aliexpress: automatic windproof umbrella">
         <div class="badge">#12</div>
-        <div class="img-wrap">
-          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Seae2da73dbbb4bca93b23164b363dfbeC.jpg" alt="Stormproof Windproof Automatic Folding Umbrella" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="img-fallback" style="display:none;">#12</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Seae2da73dbbb4bca93b23164b363dfbeC.jpg" alt="Stormproof Windproof Automatic Folding Umbrella" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Seae2da73dbbb4bca93b23164b363dfbeC.jpg', 12)">
         </div>
         <div class="card-body">
-          <h3 class="card-title">#12 Stormproof Windproof Automatic Folding Umbrella</h3>
-          <a class="btn-primary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807694701635.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807694701635.html" target="_blank" rel="nofollow noopener sponsored">Check Price on AliExpress</a>
-          <a class="btn-secondary affiliate-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-automatic-windproof-umbrella.html" data-base="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-automatic-windproof-umbrella.html" target="_blank" rel="nofollow noopener sponsored">Find Similar / Sold Out?</a>
+          <h2 class="card-title">Stormproof Windproof Automatic Folding Umbrella</h2>
+          <p class="card-sub">AliExpress: Automatic windproof umbrella</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807694701635.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Automatic-windproof-umbrella.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
         </div>
-      </div>
+      </article>
+      <article class="card" data-search="#11 mellif high volume cordless compressed air duster aliexpress: cordless compressed air duster">
+        <div class="badge">#11</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sb8846b202dd545e39b62ae4b38e3ca488.jpg" alt="Mellif High Volume Cordless Compressed Air Duster" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Sb8846b202dd545e39b62ae4b38e3ca488.jpg', 11)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Mellif High Volume Cordless Compressed Air Duster</h2>
+          <p class="card-sub">AliExpress: Cordless compressed air duster</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806105429289.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Cordless-compressed-air-duster.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#10 liquid electrical tape waterproof wire insulation aliexpress: liquid electrical tape">
+        <div class="badge">#10</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S8ae3702334b84654a3abf305ce0af94be.png" alt="Liquid Electrical Tape Waterproof Wire Insulation" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/S8ae3702334b84654a3abf305ce0af94be.png', 10)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Liquid Electrical Tape Waterproof Wire Insulation</h2>
+          <p class="card-sub">AliExpress: Liquid electrical tape</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256808929976212.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Liquid-electrical-tape.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#9 cordless digital car tire air pump aliexpress: cordless tire air pump">
+        <div class="badge">#9</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sefd9adf57ac54b7c8a33bc7c0faf8d7dO.png" alt="Cordless Digital Car Tire Air Pump" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Sefd9adf57ac54b7c8a33bc7c0faf8d7dO.png', 9)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Cordless Digital Car Tire Air Pump</h2>
+          <p class="card-sub">AliExpress: Cordless tire air pump</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809584197522.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Cordless-tire-air-pump.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#8 cordless stick water transfer pump aliexpress: cordless stick water transfer pump">
+        <div class="badge">#8</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sdde527ed7e564f0cb63ca6a7d7fc4749P.jpg" alt="Cordless Stick Water Transfer Pump" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Sdde527ed7e564f0cb63ca6a7d7fc4749P.jpg', 8)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Cordless Stick Water Transfer Pump</h2>
+          <p class="card-sub">AliExpress: Cordless stick water transfer pump</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806729438227.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Cordless-stick-water-transfer-pump.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#7 dog nail scratch board with treat box aliexpress: dog nail scratch board">
+        <div class="badge">#7</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png" alt="Dog Nail Scratch Board with Treat Box" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Scd922d5b762c432cb46fc9721acf63e5e.png', 7)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Dog Nail Scratch Board with Treat Box</h2>
+          <p class="card-sub">AliExpress: Dog nail scratch board</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256811827721743.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Dog-nail-scratch-board.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#6 rojeco automatic smart pet feeder aliexpress: rojeco automatic pet feeder">
+        <div class="badge">#6</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg" alt="ROJECO Automatic Smart Pet Feeder" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/S21db21dcc68a4e148fac29ca11ccaaccX.jpg', 6)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">ROJECO Automatic Smart Pet Feeder</h2>
+          <p class="card-sub">AliExpress: ROJECO automatic pet feeder</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256805907871999.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-ROJECO-automatic-pet-feeder.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#5 rojeco automatic smart laser cat toy aliexpress: rojeco automatic laser toy">
+        <div class="badge">#5</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg" alt="ROJECO Automatic Smart Laser Cat Toy" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/S050e901b62314fe5b53de7190e91c90eV.jpg', 5)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">ROJECO Automatic Smart Laser Cat Toy</h2>
+          <p class="card-sub">AliExpress: ROJECO automatic laser toy</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806910814614.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-ROJECO-automatic-laser-toy.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#4 interactive duck treat dispenser toy aliexpress: duck dog treat dispenser">
+        <div class="badge">#4</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg" alt="Interactive Duck Treat Dispenser Toy" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/S73f54a8136e14defa1d46e82bd6ea19bO.jpg', 4)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Interactive Duck Treat Dispenser Toy</h2>
+          <p class="card-sub">AliExpress: Duck dog treat dispenser</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809223587943.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Duck-dog-treat-dispenser.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#3 usb rechargeable glowing led dog collar aliexpress: led light up dog collar">
+        <div class="badge">#3</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg" alt="USB Rechargeable Glowing LED Dog Collar" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Se5ed4834f9e747ea95eeb9fb071f33a9c.jpg', 3)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">USB Rechargeable Glowing LED Dog Collar</h2>
+          <p class="card-sub">AliExpress: LED light up dog collar</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256807958599626.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-LED-light-up-dog-collar.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#2 waterproof dog car seat hammock cover aliexpress: dog car seat cover">
+        <div class="badge">#2</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg" alt="Waterproof Dog Car Seat Hammock Cover" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/Sac05f2608aa14ade88663eaddd4fe5f0l.jpg', 2)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Waterproof Dog Car Seat Hammock Cover</h2>
+          <p class="card-sub">AliExpress: Dog car seat cover</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256806645057902.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Dog-car-seat-cover.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+      <article class="card" data-search="#1 portable silicone dog paw cleaner cup aliexpress: dog paw cleaner cup">
+        <div class="badge">#1</div>
+        <div class="thumb">
+          <img src="https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png" alt="Portable Silicone Dog Paw Cleaner Cup" referrerpolicy="no-referrer" decoding="async" onerror="handleImgError(this, 'https://ae-pic-a1.aliexpress-media.com/kf/S8e3f1f6f45d149bfa11e59176eafde4bY.png', 1)">
+        </div>
+        <div class="card-body">
+          <h2 class="card-title">Portable Silicone Dog Paw Cleaner Cup</h2>
+          <p class="card-sub">AliExpress: Dog paw cleaner cup</p>
+          <div class="btn-group">
+            <a class="btn btn-primary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fitem%2F3256809693626812.html" target="_blank" rel="nofollow sponsored noopener">Check on AliExpress</a>
+            <a class="btn btn-secondary aff-link" href="https://rzekl.com/g/1e8d114494d68c68f17616525dc3e8/?ulp=https%3A%2F%2Fwww.aliexpress.us%2Fw%2Fwholesale-Dog-paw-cleaner-cup.html" target="_blank" rel="nofollow sponsored noopener">Find Similar / Sold Out?</a>
+          </div>
+        </div>
+      </article>
+    </section>
   </main>
-  <p class="empty-msg" id="emptyMsg">No products matched your search. Try searching by number (e.g. #8).</p>
 
   <script>
+    function handleImgError(img, origUrl, num) {
+      const step = parseInt(img.dataset.retry || '0', 10);
+      if (step === 0) {
+        img.dataset.retry = '1';
+        img.src = 'https://wsrv.nl/?url=' + encodeURIComponent(origUrl) + '&w=600&output=jpg';
+      } else {
+        img.parentElement.innerHTML = '<div class="fallback-box">Pick #' + num + '<br><span style="font-size:0.8rem;font-weight:500;margin-top:4px;">Tap button below to view</span></div>';
+      }
+    }
+
     (function() {
       const params = new URLSearchParams(window.location.search);
       const subid = params.get('subid');
       if (subid) {
-        document.querySelectorAll('.affiliate-link').forEach(link => {
-          const base = link.getAttribute('data-base');
-          if (base) {
-            link.setAttribute('href', base + '&subid=' + encodeURIComponent(subid));
-          }
+        document.querySelectorAll('a.aff-link').forEach(a => {
+          try {
+            const u = new URL(a.href);
+            u.searchParams.set('subid', subid);
+            a.href = u.toString();
+          } catch (e) {}
         });
       }
 
       const input = document.getElementById('searchInput');
-      const cards = Array.from(document.querySelectorAll('.card'));
-      const emptyMsg = document.getElementById('emptyMsg');
-
+      const cards = document.querySelectorAll('.card');
       input.addEventListener('input', function() {
-        const q = this.value.trim().toLowerCase().replace(/^#/, '');
-        let visible = 0;
+        const q = this.value.trim().toLowerCase();
         cards.forEach(card => {
-          const num = card.getAttribute('data-num');
-          const title = card.getAttribute('data-title');
-          const match = !q || num === q || title.includes(q);
-          card.style.display = match ? 'flex' : 'none';
-          if (match) visible++;
+          const hay = card.getAttribute('data-search') || '';
+          card.style.display = hay.includes(q) ? 'flex' : 'none';
         });
-        emptyMsg.style.display = visible === 0 ? 'block' : 'none';
       });
     })();
   </script>
